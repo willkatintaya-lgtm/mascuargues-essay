@@ -30,3 +30,24 @@ Non vérifié : sous-titres manuels ou automatiques (erreurs typiques de l'auto-
 
 Débit homogène (231 à 265 mots/min, écart d'environ ±7 %) : aucun texte tronqué en apparence. Débit élevé mais cohérent avec un montage serré (silences coupés), des voix qui se chevauchent et des hésitations transcrites.
 Crédits : 6 requêtes metadata réussies (+2 refusées en 429 pour cause de requêtes parallèles, normalement non facturées). Cumul session estimé : ~13.
+
+## 2026-11-26 — YouTube, sélection de l'utilisateur (12 vidéos longues)
+
+Méthode identique (Supadata natif, lang=fr, une requête à la fois, ~8-10 s d'écart). Texte copié tel quel depuis la réponse de Supadata ; rangement par chaîne (nom via noembed). Les 12 avaient des sous-titres natifs : aucune transcription IA.
+
+| Chaîne (dossier) | Vidéo | Titre | Mots |
+|---|---|---|---|
+| alex-hitchens-live | 6mf7OfTWyQ0 | 10 FEMMES VS ALEX HITCHENS ! | 23423 |
+| alex-hitchens | 6KRtPP6g0h8 | ALEX HITCHENS VS 3 FÉMINISTES ! 🤬 | 6476 |
+| alex-hitchens | 6OzYx_o7qZ4 | ALEX HITCHENS VS 2 FÉMINISTES ! 🤬 | 7557 |
+| alex-hitchens | DdC2Qvu7VrE | ALEX HITCHENS VS 2 FÉMINISTES ! 😡 | 11702 |
+| alex-hitchens | _vFrYX4pMrE | ALEX HITCHENS vs 3 EX-FÉMINISTES ! 😡 | 7458 |
+| alex-hitchens | mijFefK39QY | ALEX HITCHENS vs 4 FÉMINISTES ! 😡 | 7256 |
+| face-au-xv | pGzW2B7zrjc | 1 masculiniste face à XV féministes | 11621 |
+| frontieres | kbVkYmUrQOA | Thaïs d’Escufon : “Les femmes modernes ont tout détruit !” | 22700 |
+| le-crayon | 1l9Li8sxdUw | LE RING #8 - LES LUTTES FÉMINISTES - ALICE DE NÉMÉSIS VS NOÉMIE DE LATTRE | 8904 |
+| le-crayon | UdiaR_XFwNI | Il défend les hommes, elle défend les femmes. | 10932 |
+| le-crayon | cuflZ-Sko_A | Il défend les femmes, elle défend les hommes. | Face À L'Actu | 17228 |
+| melissa-amneris | C015JAm93rY | REACT de la version SANS CUT du débat face à Thaïs d'Escufon | 38161 |
+
+Crédits : 12 requêtes natives, ~12 crédits attendus. Cumul estimé : ~28 sur 100 (à confirmer sur le tableau de bord).
